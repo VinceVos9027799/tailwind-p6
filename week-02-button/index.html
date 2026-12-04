@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Button Lab | Component Lab</title>
     <!-- TODO: Voeg hier de Play CDN voor Tailwind CSS v4 toe. -->
   </head>
@@ -14,13 +15,13 @@
       <div>
         <!-- TODO: Laat de hoofdactie als eerste opvallen door het verschil
              tussen de tekstkleur en de achtergrond. -->
-        <button type="button">Start wandeling</button>
+        <button class="bg-sky-400 px-4 py-2 rounded-xl text-white outline-2 outline-black" type="button">Start wandeling</button>
 
         <!-- TODO: Geef de tweede actie een rustiger uiterlijk met een zichtbare rand. -->
-        <button type="button">Bekijk route</button>
+        <button class="bg-gray-400 px-4 py-2 rounded-xl outline-2" type="button">Bekijk route</button>
 
         <!-- TODO: Geef de verwijderactie een waarschuwende uitstraling die bij de set past. -->
-        <button type="button">Verwijder route</button>
+        <button class="bg-red-400 px-4 py-2 rounded-xl text-red-900 outline-2" type="button">Verwijder route</button>
       </div>
     </main>
   </body>
